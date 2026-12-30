@@ -1,0 +1,25 @@
+{
+  "name": "plugin-logseq-converter",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "GeWu 独立插件：Logseq 头部属性兼容层（虚拟 YAML 信息头 + key:: 格式写回）",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "kmgr-api": "file:./plugin-sdk/kmgr-api-0.1.0.tgz",
+    "plugin-protocol": "file:./plugin-sdk/plugin-protocol-0.1.0.tgz",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "esbuild": "^0.25.0",
+    "typescript": "~5.6.2",
+    "vitest": "4.1.12"
+  }
+}
