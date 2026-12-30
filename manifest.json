@@ -1,0 +1,13 @@
+{
+  "id": "plugin-logseq-converter",
+  "name": "Logseq 属性兼容",
+  "version": "0.2.0",
+  "description": "常驻兼容层：Logseq 头部 key:: 属性翻译为标准信息头供编辑器使用，不改写原文件",
+  "author": "GeWu 社区插件",
+  "icon": "🔄",
+  "minAppVersion": "0.53.0",
+  "background": true,
+  "capabilities": [],
+  "emits": ["markdown-editor:virtual-frontmatter-changed", "overlay:close"],
+  "handles": []
+}
